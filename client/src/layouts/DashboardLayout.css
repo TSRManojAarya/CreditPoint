@@ -1,0 +1,19 @@
+.dashboard-layout {
+    min-height: 100vh;
+    background-color: var(--bg-main);
+}
+
+.dashboard-main {
+    min-height: 100vh;
+    padding-left: 16rem;
+    /* Match sidebar width */
+    padding-top: 4rem;
+    /* Match navbar height */
+    transition: all 0.3s;
+}
+
+.dashboard-content {
+    padding: 2rem;
+    max-width: 80rem;
+    margin: 0 auto;
+}

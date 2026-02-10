@@ -1,0 +1,51 @@
+:root {
+  --primary-color: #2563eb;
+  /* blue-600 */
+  --primary-hover: #1d4ed8;
+  /* blue-700 */
+  --text-main: #111827;
+  /* gray-900 */
+  --text-secondary: #6b7280;
+  /* gray-500 */
+  --bg-main: #f9fafb;
+  /* gray-50 */
+  --bg-card: #ffffff;
+  --border-color: #e5e7eb;
+  /* gray-200 */
+  --danger-color: #ef4444;
+  /* red-500 */
+  --success-color: #10b981;
+  /* emerald-500 */
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
